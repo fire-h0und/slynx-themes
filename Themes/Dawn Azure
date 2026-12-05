@@ -1,0 +1,61 @@
+# sunny: a slynx theme that comes with slynx; light, blue on soft grey, the desktop a gradient from
+# peach into lilac.
+# slynxsys → Appearance → Themes uses it; Edit makes your own from it.
+
+theme-name  = Dawn Azure
+theme-mode  = custom
+theme-tone  = light
+theme-base  = #007dd0
+theme-harmony = analogous
+theme-tint  = 3
+theme-depth     = 38
+
+# the desktop behind all windows
+desktop-mode = gradient
+desktop     = #abe3dd
+desktop-to  = #cacde8
+
+# the colours
+background  = #e1e1e1
+surface     = #b5b5b5
+background-dark = #9f9f9f
+border      = #b5b5b5
+foreground  = #25262d
+dim         = #6a6c7a
+disabled    = #6a6c7a
+accent      = #007dd0
+focus       = #009d8d
+danger      = #e43f34
+ok          = #4e9858
+
+# corners
+radius      = 6
+
+# GTK programs: Breeze shapes, slynx colours on top; slynx's own icons
+gtk-theme       = Breeze
+icons-ours-only = off
+window-icons = off
+theme-color2 = 
+theme-color3 = 
+desktop-direction = vertical
+desktop-picture-strength = 70
+desktop-picture = wp3323178.jpg
+border-width = 2
+terminal-background = $background
+terminal-foreground = $foreground
+terminal-opacity = 70
+icon-theme  = elementary-xfce
+icon-backup = 
+bevel       = 40
+shadows     = off
+fades       = off
+font        = Noto Sans:size=11
+font-heading = Noto Serif:size=14:weight=bold
+font-small  = auto
+font-fallback = DejaVu Sans Mono
+font-mono   = monospace:size=11
+font-antialias = on
+font-hinting = slight
+font-subpixel = none
+padding     = 12
+spacing     = 6

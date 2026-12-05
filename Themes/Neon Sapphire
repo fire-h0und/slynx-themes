@@ -1,0 +1,62 @@
+# sunny: a slynx theme that comes with slynx; light, blue on soft grey, the desktop a gradient from
+# peach into lilac.
+# slynxsys → Appearance → Themes uses it; Edit makes your own from it.
+
+theme-name  = Neon Sapphire
+theme-mode  = custom
+theme-tone  = dark
+theme-base  = #304060
+theme-harmony = monochromatic
+theme-tint  = none
+theme-depth     = 38
+
+# the desktop behind all windows
+desktop-mode = color
+desktop     = #405070
+desktop-to  = #232d41
+
+# the colours
+background  = #808080
+surface     = #707070
+background-dark = #7e7e7e
+border      = #707070
+foreground  = #d0d0d0
+dim         = #505050
+disabled    = #505050
+accent      = #4d689f
+focus       = #4469b2
+danger      = #aa4d47
+ok          = #3b7d44
+
+# corners
+radius      = 2
+
+# GTK programs: Breeze shapes, slynx colours on top; slynx's own icons
+gtk-theme   = Default
+icons-ours-only = off
+window-icons    = on
+theme-color2 = 
+theme-color3 = 
+desktop-direction = vertical
+desktop-picture-strength = 19
+desktop-picture = WoodsLynx.jpg
+border-width = 2
+terminal-background = $background
+terminal-foreground = $foreground
+terminal-opacity = 70
+icon-theme  = elementary-xfce
+icon-backup = 
+bevel       = 7
+shadows     = off
+fades       = off
+font        = Noto Sans:size=11
+font-heading = Noto Serif:size=14:weight=bold
+font-small  = auto
+font-fallback = DejaVu Sans Mono
+font-mono   = Terminus:size=11
+font-antialias = on
+font-hinting = slight
+font-subpixel = none
+desktop-picture-tint = off
+padding     = 8
+spacing     = 6
