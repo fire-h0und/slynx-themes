@@ -1,0 +1,43 @@
+# slynx: the theme that comes with slynx
+# slynxsys → Desktop → Appearance → Saved themes uses it; Theme makes your own from it.
+# Worked out automatically: dark, the slynx blue, analogous (its neighbours on the colour wheel),
+# grey windows, the desktop a gradient from teal into deep indigo.
+
+theme-name  = Dark Side
+theme-mode  = custom
+theme-tone    = dark
+theme-base  = #0d0101
+theme-harmony = monochromatic
+theme-tint  = none
+theme-depth   = 70
+
+desktop-mode = color
+desktop-direction = vertical
+
+# the colours that came out of it
+background  = #080808
+surface     = #151515
+background-dark = #030303
+border      = #151515
+foreground  = #d48282
+dim         = #843333
+disabled    = #843333
+accent      = #d41010
+focus       = #ce2020
+danger      = #943a35
+ok          = #2f843b
+desktop     = #060000
+desktop-to  = #291010
+desktop-picture = entrance.jpg
+desktop-picture-strength = 25
+font        = D\-DIN:size=11
+font-heading = Oxanium:size=14:weight=bold
+font-small  = auto
+font-fallback = DejaVu Sans Mono
+font-mono   = Terminus:size=11
+font-antialias = on
+font-hinting = medium
+font-subpixel = rgb
+theme-color2 = 
+theme-color3 = 
+title-size  = normal

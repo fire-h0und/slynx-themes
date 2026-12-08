@@ -1,0 +1,50 @@
+# slynx: the theme that comes with slynx
+# slynxsys → Desktop → Appearance → Saved themes uses it; Theme makes your own from it.
+# Worked out automatically: dark, the slynx blue, analogous (its neighbours on the colour wheel),
+# grey windows, the desktop a gradient from teal into deep indigo.
+
+theme-name  = Midnight Jade Omage C128D
+theme-mode  = custom
+theme-tone    = dark
+theme-base  = #37881c
+theme-harmony = monochromatic
+theme-tint  = none
+theme-depth   = 70
+
+desktop-mode = color
+desktop-direction = vertical
+
+# the colours that came out of it
+background  = #1b1b1b
+surface     = #252525
+background-dark = #131313
+border      = #252525
+foreground  = #629042
+dim         = #1b5f19
+disabled    = #1b5f19
+accent      = #37881c
+focus       = #5cc739
+danger      = #da3b31
+ok          = #27b43a
+desktop     = #131313
+desktop-to  = #162910
+desktop-picture = 
+desktop-picture-strength = 100
+font        = D\-DIN:size=11
+font-heading = Oxanium:size=14:weight=bold
+font-small  = auto
+font-fallback = DejaVu Sans Mono
+font-mono   = Terminus:size=11
+font-antialias = on
+font-hinting = medium
+font-subpixel = rgb
+theme-color2 = 
+theme-color3 = 
+window-icons = off
+radius      = 1
+border-width = 2
+bevel       = 7
+title-size  = normal
+icon-color  = #37881c
+icon-color-to = #37881c
+icon-colors = own

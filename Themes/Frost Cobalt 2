@@ -1,0 +1,66 @@
+# sunny: a slynx theme that comes with slynx; light, blue on soft grey, the desktop a gradient from
+# peach into lilac.
+# slynxsys → Appearance → Themes uses it; Edit makes your own from it.
+
+theme-name  = Frost Cobalt
+theme-mode  = custom
+theme-tone  = light
+theme-base  = #6989c5
+theme-harmony = monochromatic
+theme-tint  = none
+theme-depth     = 38
+
+# the desktop behind all windows
+desktop-mode = color
+desktop     = #b2c0dc
+desktop-to  = #cad5e8
+
+# the colours
+background  = #f0f0f0
+surface     = #e0e0e0
+background-dark = #f0f0f0
+border      = #e0e0e0
+foreground  = #303030
+dim         = #707070
+disabled    = #707070
+accent      = #6989c5
+focus       = #708fc9
+danger      = #cd7069
+ok          = #628867
+
+# corners
+radius      = 2
+
+# GTK programs: Breeze shapes, slynx colours on top; slynx's own icons
+gtk-theme   = Default
+icons-ours-only = off
+window-icons    = on
+theme-color2 = 
+theme-color3 = 
+desktop-direction = vertical
+desktop-picture-strength = 19
+desktop-picture = WinterLynx.jpg
+border-width = 2
+terminal-background = $background
+terminal-foreground = $foreground
+terminal-opacity = 70
+icon-theme  = elementary-xfce
+icon-backup = 
+bevel       = 0
+shadows     = off
+fades       = off
+font        = D\-DIN:size=11
+font-heading = Oxanium:size=14:weight=bold
+font-small  = auto
+font-fallback = DejaVu Sans Mono
+font-mono   = Terminus:size=11
+font-antialias = on
+font-hinting = medium
+font-subpixel = rgb
+desktop-picture-tint = off
+padding     = 8
+spacing     = 6
+title-size  = normal
+icon-color  = #6989c5
+icon-color-to = #3a4c6f
+icon-colors = own
