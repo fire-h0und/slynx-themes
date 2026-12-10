@@ -1,0 +1,52 @@
+# sunny: a slynx theme that comes with slynx; light, warm grey with an orange accent, the desktop a
+# gradient from morning sky into sand (after SCerovec's colours).
+# slynxsys → Appearance → Themes uses it; Edit makes your own from it.
+
+theme-name  = Frost Lemon
+theme-mode  = auto
+theme-tone      = light
+theme-base  = #f0ff28
+theme-harmony = tetradic
+theme-tint  = 2
+theme-depth     = 38
+
+# the desktop behind all windows
+desktop-mode    = gradient
+desktop     = #abb3e3
+desktop-to  = #e8cadb
+
+# the colours
+background  = #e7e8eb
+surface     = #bfc0c5
+background-dark = #cbcdd7
+border      = #bfc0c5
+foreground  = #25262d
+dim         = #606476
+disabled    = #606476
+accent      = #7b8400
+focus       = #2849ff
+danger      = #ca2c21
+ok          = #388a43
+
+# corners
+radius      = 2
+
+# GTK programs: Breeze shapes, slynx colours on top; slynx's own icons
+gtk-theme       = Breeze
+icons-ours-only = on
+window-icons    = on
+font        = D\-DIN:size=11
+font-heading = Oxanium:size=14:weight=bold
+font-mono   = Terminus:size=11
+font-hinting = medium
+font-subpixel = rgb
+icon-color  = #abcbe3
+icon-color-to = #e8cad6
+theme-color2 = #2849ff
+theme-color3 = #ff289c
+icon-colors = own
+padding     = 10
+spacing     = 6
+bevel       = 7
+theme-own   = 
+gtk-icons   = on
